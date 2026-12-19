@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2,4169E1&height=200&section=header&text=Ayesha%20Saddiqua&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Student%20%7C%20Aspiring%20AI%20%26%20Software%20Developer&descAlignY=55&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Artificial+Intelligence+Student;Exploring+AI+%26+Machine+Learning;Building+Creative+Projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub%3BArtificial+Intelligence+Student%3BExploring+AI+%26+Machine+Learning%3BBuilding+Creative+Projects" alt="Typing SVG" />font=Fira+Code&size=20&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Artificial+Intelligence+Student;Exploring+AI+%26+Machine+Learning;Building+Creative+Projects" alt="Typing SVG" />
 
 </div>
 

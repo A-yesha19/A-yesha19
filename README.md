@@ -91,20 +91,20 @@ Academic implementations and practical experiments involving:
 
 ---
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A-yesha1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="Ayesha's GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-yesha1&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=A-yesha19&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-yesha19&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=A-yesha1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=A-yesha19&theme=tokyonight&hide_border=true" />
 </p>
 
----
 
 ### 🤝 Let's Connect!
 

@@ -1,6 +1,14 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Ayesha%20Saddiqua&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&height=50&lines=Artificial+Intelligence+Student;Aspiring+AI+%26+Software+Developer;Exploring+Machine+Learning;Building+Creative+Projects" alt="Typing SVG"/>
+
+</div>
+
+<div align="center">
+
 # 💜 Ayesha Saddiqua
 
 ### 🎓 Artificial Intelligence Student | Aspiring AI & Software Developer
@@ -118,5 +126,13 @@ An AI-based application designed to help people connect lost and found items thr
 ### 💜 "Dream Big. Learn More. Build Better."
 
 **Thanks for visiting my profile!**
+
+</div>
+
+<div align="center">
+
+### 💜 Dream Big • Code Bigger • Keep Learning
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
 
 </div>
